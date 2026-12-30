@@ -84,3 +84,5 @@ The video's value is not in confirming any single scandal. It is in the shift it
 ---
 
 *Source: "Did AI Just Expose the Biggest Science Scandal Ever?" by Dylan Bradley, transcript generated with Apple's SpeechAnalyzer API.*
+
+<img src="/assets/img/mass_audit/title.png" alt="The Mass Audit: How AI Is Exposing Fraud in Science and Everything Else" style="display:block; margin:2em auto; width:50%; max-width:100%;">
